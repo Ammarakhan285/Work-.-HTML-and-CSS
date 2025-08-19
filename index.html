@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sunset Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Sunset background */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      min-height: 100vh;
+      background: url('./purple.jpg') center/cover no-repeat, linear-gradient(120deg, #ff9966, #ff5e62, #ffc3a0, #ffafbd);
+      background-blend-mode: overlay;
+      color: #fff;
+    }
+
+    /* Navbar */
+    .logos{ padding-right: 500px;
+
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: rgba(255, 182, 193, 0.2);
+      backdrop-filter: blur(8px);
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 1.5rem;
+      font-size: 1.1rem;
+      font-weight: 900;
+      transition: color 0.2s;
+      position: relative;
+    }
+    nav a::after {
+      content: '';
+      display: block;
+      width: 0;
+      height: 2px;
+      background: #ffb6c1;
+      transition: width 0.3s;
+      margin: 0 auto;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+    nav a:hover {
+      color: #ffb6c1;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 2rem;
+      margin: 2rem auto;
+      max-width: 700px;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+      padding: 3rem 2rem;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      letter-spacing: 2px;
+      color: #fff;
+      text-shadow: 0 2px 8px #ffb6c1;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 2rem;
+      color: #fff;
+      text-shadow: 0 1px 4px #ffb6c1;
+    }
+    .btn {
+      background: #ffb6c1;
+      color: #fff;
+      border: none;
+      border-radius: 2rem;
+      padding: 0.8rem 2.2rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 2px 8px #ffb6c1a0;
+      transition: background 0.2s, color 0.2s;
+    }
+    .btn:hover {
+      background: #fff;
+      color: #ff5e62;
+    }
+
+    /* Slides/Sections */
+    
+    
+    .section {
+      max-width: 700px;
+      margin: 2rem auto;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 1.5rem;
+      padding: 2rem;
+      box-shadow: 0 4px 16px 0 rgba(255, 182, 193, 0.15);
+      backdrop-filter: blur(6px);
+    }
+    .section h2 {
+      color: #fff;
+      margin-bottom: 1rem;
+      text-shadow: 0 1px 4px #ffb6c1;
+    }
+    .section p {
+      color: #fff;
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 800px) {
+      .hero, .section {
+        max-width: 95vw;
+        padding: 1.5rem 1rem;
+      }
+      .hero h1 {
+        font-size: 2.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <nav>
+      <div class="logos">
+    <h1>Sunset Bliss AI</h1>
+       </div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#login">Login</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h1>Welcome to Sunset Bliss</h1>
+    <p>Experience the calm and beauty of a sunset, right from your screen. Enjoy our soft, modern design and smooth navigation.</p>
+    <button class="btn">Get Started</button>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About</h2>
+    <p>
+      Our website is inspired by the tranquil colors of the sunset. We blend beautiful visuals with a modern, soft UI to create
+       a relaxing experience for our users.Sunset Bliss artificial intelligence (AI) is a set of technologies that enable computers to perform
+        a variety of advanced functions, including the ability to see, understand and translate spoken and written language, analyze
+         data, make recommendations, and more.Writing code with AI based on a description involves utilizing AI-powered code generation tools or platforms. The general process is as follows:
+         Select the AI Tool:
+         Choose an AI code generation tool or platform that suits your needs. Examples include sunsetbliss, specialized AI coding assistants like AskCodi or Superblocks, or integrated AI features within IDEs like JetBrains AI Assistant.
+         Provide a Clear Description (Prompt Engineering):
+         Be Specific: Clearly describe the desired functionality, purpose, and any specific requirements of the code. The more detailed and precise your description, the better the AI can understand your intent.
+         Specify Language/Framework: Indicate the programming language (e.g., Python, JavaScript, C++) and any relevant frameworks or libraries you want the code to use.
+         Include Examples (Optional but Recommended): For complex tasks, providing small code snippets or examples of desired input/output can significantly improve the AI's understanding and the quality of the generated code.
+         Handle Edge Cases: Consider and mention any special conditions, error handling, or edge cases that the code should address.
+         Generate the Code:
+         Input your description into the AI tool and initiate the code generation process. The AI will analyze your prompt and produce code based on its training data and understanding.
+         Review and Refine:
+         Verify Correctness: Thoroughly review the generated code for accuracy, logical errors, and adherence to your requirements.
+         Test the Code: Run the generated code to ensure it functions as expected and handles various scenarios correctly.
+         Refactor and Optimize: While AI can generate functional code, you may need to refactor it for better readability, maintainability, or performance according to your project's standards.
+         Add Comments and Documentation: Add comments within the code and update any relevant documentation to explain the code's purpose and functionality.
+    </p>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact</h2>
+    <p>
+        A contact description typically includes the official name, address, phone number, email address, and sometimes a contact form or a link to one. It provides the information necessary for someone to communicate with an individual or organization. 
+        Here's a breakdown of common elements:
+        Official Name: The legal or registered name of the company or organization. 
+        Address: The physical location of the business, including street address, city, state, and zip code. 
+        Phone Number: The primary telephone number for contact. 
+        Email Address: The email address for general inquiries or specific departments. 
+        Contact Form: A form embedded on a website that allows users to submit information directly. 
+        Other Options: Some contact descriptions may also include fax numbers, social media links, or a link to a map showing the business location. </a>.
+    </p>
+  </section>
+
+  <section class="section" id="login">
+    <h2>Login</h2>
+    <form>
+      <input type="text" placeholder="Username" style="padding:0.7rem 1rem;border-radius:1rem;border:none;margin-bottom:1rem;width:90%;max-width:300px;box-shadow:0 1px 4px #ffb6c1a0;"><br>
+      <input type="password" placeholder="Password" style="padding:0.7rem 1rem;border-radius:1rem;border:none;margin-bottom:1rem;width:90%;max-width:300px;box-shadow:0 1px 4px #ffb6c1a0;"><br>
+      <button class="btn" type="submit">Login</button>
+    </form>
+  </section>
+</body>
+</html>
